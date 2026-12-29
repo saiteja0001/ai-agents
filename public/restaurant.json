@@ -1,0 +1,15 @@
+{
+  "dataNote": "Sample demo data for this AI agent project; replace with verified restaurant information before real use.",
+  "name": "Saiteja Eats",
+  "type": "Casual Indian restaurant",
+  "about": "A neighborhood restaurant serving Indian meals, snacks, and drinks.",
+  "cuisine": ["South Indian", "North Indian", "Vegetarian options"],
+  "address": "Demo Food Court, Sample Market, Hyderabad, Telangana",
+  "phone": "+91 00000 00000 (demo number)",
+  "hours": {
+    "Monday-Sunday": "11:00 AM-10:00 PM"
+  },
+  "services": ["Dine-in", "Takeaway", "Delivery"],
+  "facilities": ["Family seating", "Digital payments"],
+  "priceRange": "₹100-₹300 per person (sample estimate)"
+}
