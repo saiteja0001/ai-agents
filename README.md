@@ -33,6 +33,14 @@ Run with a question as an argument, for example:
 node src/ask.js "What is the cost of Paneer Roll at Saiteja Eats?"
 ```
 
+The LangChain examples use the same Groq and local data tools:
+
+```sh
+node langchain/chat.js "Tell me Saiteja Eats' location and opening hours."
+node langchain/agent.js "Is Paneer Roll available right now?"
+node langchain/streamChat.js "Tell me Saiteja Eats' location and opening hours."
+```
+
 The menu and stock tools expect JSON files at
 `http://127.0.0.1:3003/menu.json` and `http://127.0.0.1:3003/stock.json`.
 Start the local file server with `npx http-server -p 3003 -c-1`.
